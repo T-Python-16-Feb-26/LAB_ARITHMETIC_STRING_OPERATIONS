@@ -1,0 +1,2 @@
+print(tax)
+print(total)
