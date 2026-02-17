@@ -1,2 +1,0 @@
-print(tax)
-print(total)
